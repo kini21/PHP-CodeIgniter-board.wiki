@@ -53,7 +53,7 @@ flush privileges; </code></pre><br>
 </code></pre>
 <br>
 
-*2.4 reply 테이블*
+*2.4 Reply 테이블*
 <pre><code>create or replace table reply ( -- 댓글 테이블
            reply_id int primary key auto_increment,  -- 댓글 번호
            board_id int, -- 게시글 번호
