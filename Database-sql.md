@@ -19,7 +19,7 @@ flush privileges; </code></pre><br>
 <br>
 
 *2.1 Category 테이블*
-<pre><code>create or replace table category( -- 카테고리 테이블 
+<pre><code>create table category( -- 카테고리 테이블 
            category_id int primary key auto_increment, -- 카테고리번호
            category_name varchar(50), -- 카테고리명
            category_rank int -- 카테고리 순서
@@ -28,7 +28,7 @@ flush privileges; </code></pre><br>
 <br>
 
 *2.2 Sub_Category 테이블*
-<pre><code>create or replace table Sub_Category( -- 서브 카테고리 테이블
+<pre><code>create table Sub_Category( -- 서브 카테고리 테이블
            sub_category_id int primary key auto_increment, -- 서브 카테고리번호
            category_id int not null, -- 카테고리번호
            sub_category_name varchar(50),
@@ -39,7 +39,7 @@ flush privileges; </code></pre><br>
 <br>
 
 *2.3 Board 테이블*
-<pre><code>create or replace table board( -- 게시글 테이블
+<pre><code>create table board( -- 게시글 테이블
            board_id int primary key auto_increment, -- 게시글 번호
            title varchar(100), -- 제목
            description text, -- 본문
@@ -54,7 +54,7 @@ flush privileges; </code></pre><br>
 <br>
 
 *2.4 Reply 테이블*
-<pre><code>create or replace table reply ( -- 댓글 테이블
+<pre><code>create table reply ( -- 댓글 테이블
            reply_id int primary key auto_increment,  -- 댓글 번호
            board_id int, -- 게시글 번호
            author varchar(50), -- 작성자
