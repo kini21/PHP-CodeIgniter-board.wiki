@@ -46,8 +46,9 @@ flush privileges; </code></pre><br>
            author varchar(50), -- 작성자
            board_created datetime default current_timestamp, -- 게시글 작성일
            email varchar(20), -- 이메일
-           password varchar(50), -- 비밀번호
+           password varchar(50) default 'N', -- 비밀번호
            sub_category_id int, -- 서브 카테고리번호
+           tel varchar(15),
            foreign key(sub_category_id) references sub_Category(sub_category_id)
            );
 </code></pre>
