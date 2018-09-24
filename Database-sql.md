@@ -49,6 +49,8 @@ flush privileges; </code></pre><br>
            password varchar(50) default 'N', -- 비밀번호
            sub_category_id int, -- 서브 카테고리번호
            tel varchar(15),
+           secret varchar(1) default 'N',
+           hits int(11) default 0
            foreign key(sub_category_id) references sub_Category(sub_category_id)
            );
 </code></pre>
