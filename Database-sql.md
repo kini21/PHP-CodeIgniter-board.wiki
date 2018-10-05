@@ -67,7 +67,7 @@ flush privileges; </code></pre><br>
            );
 </code></pre>
 
-*2.4 Admin 테이블*
+*2.5 Admin 테이블*
 <pre><code>create table admin ( -- 어드민 테이블
            admin_id int primary key auto_increment,  -- 어드민 번호
            id varchar(50), -- 아이디
