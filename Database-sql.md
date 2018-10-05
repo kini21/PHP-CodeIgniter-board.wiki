@@ -66,3 +66,14 @@ flush privileges; </code></pre><br>
            foreign key(board_id) references board(board_id)
            );
 </code></pre>
+
+*2.4 Admin 테이블*
+<pre><code>create table admin ( -- 어드민 테이블
+           admin_id int primary key auto_increment,  -- 어드민 번호
+           id varchar(50), -- 아이디
+           password varchar(50), -- 패스워드
+           name varchar(50), -- 이름
+           email varchar(50), -- 이메일 
+           tel varchar(50) -- 전화번호
+           );
+</code></pre>
